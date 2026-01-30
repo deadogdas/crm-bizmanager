@@ -1,10 +1,7 @@
 from fastapi import FastAPI
 from app.core.database import engine, Base
-from app.models import user
-from app.api.v1.endpoints import users
-from app.api.v1.endpoints import users, clients
-from app.api.v1.endpoints import users, clients, orders
 from app.models import user, client, order
+from app.api.v1.endpoints import users, clients, orders, stats
 
 Base.metadata.create_all(bind=engine)
 
@@ -17,6 +14,7 @@ app = FastAPI(
 app.include_router(users.router, prefix="/api/v1/users", tags=["users"])
 app.include_router(clients.router, prefix="/api/v1/clients", tags=["clients"])
 app.include_router(orders.router, prefix="/api/v1/orders", tags=["orders"])
+app.include_router(stats.router, prefix="/api/v1/stats", tags=["statistics"])
 
 @app.get("/")
 def read_root():
