@@ -65,7 +65,7 @@ crm-bizmanager/
 
 ```bash
 # Клонировать репозиторий
-git clone https://github.com/YOUR_USERNAME/crm-bizmanager.git
+git clone https://github.com/deadogdas/crm-bizmanager.git
 cd crm-bizmanager/backend
 
 # Запустить всё одной командой
