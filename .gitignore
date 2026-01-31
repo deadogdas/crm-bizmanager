@@ -41,6 +41,8 @@ htmlcov/
 
 # Alembic
 alembic/versions/*.pyc
+alembic/versions/__pycache__/
+*.pyc
 
 # Distribution / packaging
 build/
