@@ -13,7 +13,6 @@ class TaskBase(BaseModel):
 
 class TaskCreate(TaskBase):
     assigned_to_id: int
-    created_by_id: int
 
 class TaskUpdate(BaseModel):
     title: Optional[str] = None

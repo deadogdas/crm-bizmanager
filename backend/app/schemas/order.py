@@ -11,7 +11,7 @@ class OrderBase(BaseModel):
     client_id: int
 
 class OrderCreate(OrderBase):
-    user_id: int
+    user_id: Optional[int] = None
 
 class OrderUpdate(BaseModel):
     title: Optional[str] = None
