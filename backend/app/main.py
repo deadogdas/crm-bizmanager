@@ -4,7 +4,6 @@ from app.core.database import engine, Base
 from app.models import user, client, order, task
 from app.api.v1.endpoints import users, clients, orders, stats, tasks, auth
 
-Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
     title="CRM BizManager",
